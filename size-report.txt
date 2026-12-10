@@ -1,0 +1,71 @@
+web: web — 28.0 MB
+
+контент (content.rpak):
+файлов: 241, исходный размер 33.8 MB -> пак 15.0 MB (44.3%), дубликатов: 5
+по папкам (в паке):
+  6.3 MB	engine/  (исходно 6.9 MB)
+  5.6 MB	art/  (исходно 5.9 MB)
+  2.1 MB	_atlas/  (исходно 19.6 MB)
+  809.8 KB	ui/  (исходно 938.5 KB)
+  71.3 KB	audio/  (исходно 96.1 KB)
+  11.0 KB	data/  (исходно 37.2 KB)
+  6.9 KB	scripts/  (исходно 21.0 KB)
+  5.1 KB	rules/  (исходно 37.4 KB)
+  2.3 KB	(корень)  (исходно 5.8 KB)
+  2.0 KB	fonts/  (исходно 211.6 KB)
+  981 B	sprites/  (исходно 981 B)
+  244 B	input/  (исходно 507 B)
+  147 B	maps/  (исходно 510 B)
+самые большие файлы (в паке):
+  2.2 MB	engine/fx/physis/flame_tall_full_16x4.png  [без сжатия]
+  1.5 MB	engine/fx/physis/smoke_full_8x8.png  [без сжатия]
+  1.4 MB	_atlas/ui-0.rtex
+  1.3 MB	engine/fx/physis/fireball_full_8x8.png  [без сжатия]
+  689.6 KB	art/bg/battle_bg.png  [без сжатия]
+  539.2 KB	_atlas/effects-0.rtex
+  518.7 KB	engine/fx/physis/flame_tall_16x4.png  [без сжатия]
+  515.3 KB	engine/fx/physis/flame_16x4.png  [без сжатия]
+  235.1 KB	art/monsters/hydra.png  [без сжатия]
+  230.4 KB	ui/art/mon_hydra_windup.png  [без сжатия]
+  229.5 KB	art/b/monsters/hydra_windup.png  [без сжатия]
+  227.1 KB	art/monsters/hydra_windup.png  [без сжатия]
+  226.3 KB	ui/art/mon_hydra.png  [без сжатия]
+  224.1 KB	art/b/monsters/hydra.png  [без сжатия]
+  215.4 KB	engine/fonts/ui.ttf
+атласы текстур (профиль web, страница до 2048):
+  91 текстур -> 3 стр., заполнение 91.5%, дубликатов 0
+  в паке: было 2.9 MB -> стало 2.1 MB (экономия 775.0 KB)
+  видеопамять: было 21.1 MB -> стало 19.6 MB
+  группа effects             2 текстур (2 уник.) -> 1 стр., 98.5%
+  группа ui                 89 текстур (89 уник.) -> 2 стр., 90.7%
+  не в атласе: engine/fx/physis/fireball_full_8x8.png — too large (1024x1024 > 512)
+  не в атласе: engine/fx/physis/flame_16x4.png — too large (1024x512 > 512)
+  не в атласе: engine/fx/physis/flame_tall_16x4.png — too large (1024x512 > 512)
+  не в атласе: engine/fx/physis/flame_tall_full_16x4.png — too large (2048x1024 > 512)
+  не в атласе: engine/fx/physis/smoke_full_8x8.png — too large (1024x1024 > 512)
+  не в атласе: ui/art/arena_bg.png — too large (780x420 > 512)
+  не в атласе: ui/art/mon_hydra.png — too large (571x545 > 512)
+  не в атласе: ui/art/mon_hydra_hurt.png — too large (571x545 > 512)
+  не в атласе: ui/art/mon_hydra_hurt_white.png — too large (571x545 > 512)
+  не в атласе: ui/art/mon_hydra_white.png — too large (571x545 > 512)
+  ... ещё 6 не в атласе
+
+звук (профиль web):
+  audio/block.wav [adpcm, моно, 32 кГц] 18 КБ -> 4 КБ
+  audio/crack.wav [adpcm, моно, 32 кГц] 52 КБ -> 10 КБ
+  audio/forge.wav [adpcm, моно, 32 кГц] 35 КБ -> 7 КБ
+  audio/heal.wav [adpcm, моно, 32 кГц] 35 КБ -> 7 КБ
+  audio/hit.wav [adpcm, моно, 32 кГц] 31 КБ -> 6 КБ
+  audio/junk.wav [adpcm, моно, 32 кГц] 22 КБ -> 4 КБ
+  audio/lock.wav [adpcm, моно, 32 кГц] 19 КБ -> 4 КБ
+  audio/lose.wav [adpcm, 32 кГц] 69 КБ -> 13 КБ
+  audio/merge.wav [adpcm, моно, 32 кГц] 16 КБ -> 3 КБ
+  audio/pair.wav [adpcm, моно, 32 кГц] 22 КБ -> 4 КБ
+  audio/poison.wav [adpcm, моно, 32 кГц] 26 КБ -> 5 КБ
+  audio/refuse.wav [adpcm, 32 кГц] 13 КБ -> 3 КБ
+  audio/shield.wav [adpcm, моно, 32 кГц] 26 КБ -> 5 КБ
+  audio/tap.wav [adpcm, 32 кГц] 7 КБ -> 2 КБ
+  audio/thud.wav [adpcm, моно, 32 кГц] 26 КБ -> 5 КБ
+  audio/win.wav [adpcm, 32 кГц] 78 КБ -> 15 КБ
+  audio/windup.wav [adpcm, моно, 32 кГц] 33 КБ -> 7 КБ
+  звук всего: 521 КБ -> 97 КБ

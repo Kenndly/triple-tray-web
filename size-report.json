@@ -1,0 +1,129 @@
+{
+  "target": "web",
+  "artifact": "web",
+  "artifactBytes": 29388538,
+  "pack": {
+    "rawBytes": 35428268,
+    "packBytes": 15679411,
+    "entries": 241,
+    "duplicates": 5,
+    "top": [
+      {
+        "path": "engine/fx/physis/flame_tall_full_16x4.png",
+        "rawBytes": 2320868,
+        "storedBytes": 2320868
+      },
+      {"path": "engine/fx/physis/smoke_full_8x8.png", "rawBytes": 1557716, "storedBytes": 1557716},
+      {"path": "_atlas/ui-0.rtex", "rawBytes": 16451096, "storedBytes": 1468390},
+      {
+        "path": "engine/fx/physis/fireball_full_8x8.png",
+        "rawBytes": 1314761,
+        "storedBytes": 1314761
+      },
+      {"path": "art/bg/battle_bg.png", "rawBytes": 706197, "storedBytes": 706197},
+      {"path": "_atlas/effects-0.rtex", "rawBytes": 2040216, "storedBytes": 552098},
+      {"path": "engine/fx/physis/flame_tall_16x4.png", "rawBytes": 531148, "storedBytes": 531148},
+      {"path": "engine/fx/physis/flame_16x4.png", "rawBytes": 527712, "storedBytes": 527712},
+      {"path": "art/monsters/hydra.png", "rawBytes": 240791, "storedBytes": 240791},
+      {"path": "ui/art/mon_hydra_windup.png", "rawBytes": 235918, "storedBytes": 235918},
+      {"path": "art/b/monsters/hydra_windup.png", "rawBytes": 235003, "storedBytes": 235003},
+      {"path": "art/monsters/hydra_windup.png", "rawBytes": 232524, "storedBytes": 232524},
+      {"path": "ui/art/mon_hydra.png", "rawBytes": 231782, "storedBytes": 231782},
+      {"path": "art/b/monsters/hydra.png", "rawBytes": 229500, "storedBytes": 229500},
+      {"path": "engine/fonts/ui.ttf", "rawBytes": 512672, "storedBytes": 220575}
+    ]
+  },
+  "atlas": {
+    "enabled": true,
+    "profile": "web",
+    "maxPage": 2048,
+    "candidates": 107,
+    "atlased": 91,
+    "framedSheets": 0,
+    "duplicates": 0,
+    "pages": 3,
+    "occupancyPercent": 91.5,
+    "sourceBytes": 3008643,
+    "atlasBytes": 20595805,
+    "storedBytes": 2215039,
+    "bytesSaved": 793604,
+    "gpuBytesBefore": 22130796,
+    "gpuBytesAfter": 20588416,
+    "textureBindsBefore": 91,
+    "textureBindsAfter": 3,
+    "groups": [
+      {
+        "group": "effects",
+        "textures": 2,
+        "unique": 2,
+        "pages": 1,
+        "occupancyPercent": 98.5
+      },
+      {
+        "group": "ui",
+        "textures": 89,
+        "unique": 89,
+        "pages": 2,
+        "occupancyPercent": 90.7
+      }
+    ],
+    "excluded": [
+      {
+        "path": "engine/fx/physis/fireball_full_8x8.png",
+        "reason": "too large (1024x1024 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/flame_16x4.png",
+        "reason": "too large (1024x512 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/flame_tall_16x4.png",
+        "reason": "too large (1024x512 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/flame_tall_full_16x4.png",
+        "reason": "too large (2048x1024 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/smoke_full_8x8.png",
+        "reason": "too large (1024x1024 > 512)",
+        "fixMaxSize": 512
+      },
+      {"path": "ui/art/arena_bg.png", "reason": "too large (780x420 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/mon_hydra.png", "reason": "too large (571x545 > 512)", "fixMaxSize": 512},
+      {
+        "path": "ui/art/mon_hydra_hurt.png",
+        "reason": "too large (571x545 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "ui/art/mon_hydra_hurt_white.png",
+        "reason": "too large (571x545 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "ui/art/mon_hydra_white.png",
+        "reason": "too large (571x545 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "ui/art/mon_hydra_windup.png",
+        "reason": "too large (571x545 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "ui/art/mon_hydra_windup_white.png",
+        "reason": "too large (571x545 > 512)",
+        "fixMaxSize": 512
+      },
+      {"path": "ui/art/panel_board.png", "reason": "too large (736x648 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/panel_shelf.png", "reason": "too large (764x236 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/panel_top.png", "reason": "too large (760x92 > 512)", "fixMaxSize": 512},
+      {"path": "sprites/tile.png", "reason": "alone in group units"}
+    ]
+  }
+}
