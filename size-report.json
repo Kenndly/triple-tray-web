@@ -1,11 +1,11 @@
 {
   "target": "web",
   "artifact": "web",
-  "artifactBytes": 29388538,
+  "artifactBytes": 29637381,
   "pack": {
-    "rawBytes": 35428268,
-    "packBytes": 15679411,
-    "entries": 241,
+    "rawBytes": 35876926,
+    "packBytes": 15914333,
+    "entries": 250,
     "duplicates": 5,
     "top": [
       {
@@ -13,8 +13,8 @@
         "rawBytes": 2320868,
         "storedBytes": 2320868
       },
+      {"path": "_atlas/ui-0.rtex", "rawBytes": 16678936, "storedBytes": 1647189},
       {"path": "engine/fx/physis/smoke_full_8x8.png", "rawBytes": 1557716, "storedBytes": 1557716},
-      {"path": "_atlas/ui-0.rtex", "rawBytes": 16451096, "storedBytes": 1468390},
       {
         "path": "engine/fx/physis/fireball_full_8x8.png",
         "rawBytes": 1314761,
@@ -37,19 +37,19 @@
     "enabled": true,
     "profile": "web",
     "maxPage": 2048,
-    "candidates": 107,
-    "atlased": 91,
+    "candidates": 125,
+    "atlased": 109,
     "framedSheets": 0,
     "duplicates": 0,
     "pages": 3,
-    "occupancyPercent": 91.5,
-    "sourceBytes": 3008643,
-    "atlasBytes": 20595805,
-    "storedBytes": 2215039,
-    "bytesSaved": 793604,
-    "gpuBytesBefore": 22130796,
-    "gpuBytesAfter": 20588416,
-    "textureBindsBefore": 91,
+    "occupancyPercent": 93.7,
+    "sourceBytes": 3255073,
+    "atlasBytes": 20848845,
+    "storedBytes": 2414967,
+    "bytesSaved": 840106,
+    "gpuBytesBefore": 23195756,
+    "gpuBytesAfter": 20840192,
+    "textureBindsBefore": 109,
     "textureBindsAfter": 3,
     "groups": [
       {
@@ -61,10 +61,10 @@
       },
       {
         "group": "ui",
-        "textures": 89,
-        "unique": 89,
+        "textures": 107,
+        "unique": 107,
         "pages": 2,
-        "occupancyPercent": 90.7
+        "occupancyPercent": 93.1
       }
     ],
     "excluded": [

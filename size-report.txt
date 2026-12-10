@@ -1,25 +1,25 @@
-web: web — 28.0 MB
+web: web — 28.3 MB
 
 контент (content.rpak):
-файлов: 241, исходный размер 33.8 MB -> пак 15.0 MB (44.3%), дубликатов: 5
+файлов: 250, исходный размер 34.2 MB -> пак 15.2 MB (44.4%), дубликатов: 5
 по папкам (в паке):
   6.3 MB	engine/  (исходно 6.9 MB)
   5.6 MB	art/  (исходно 5.9 MB)
-  2.1 MB	_atlas/  (исходно 19.6 MB)
-  809.8 KB	ui/  (исходно 938.5 KB)
-  71.3 KB	audio/  (исходно 96.1 KB)
-  11.0 KB	data/  (исходно 37.2 KB)
-  6.9 KB	scripts/  (исходно 21.0 KB)
-  5.1 KB	rules/  (исходно 37.4 KB)
-  2.3 KB	(корень)  (исходно 5.8 KB)
+  2.3 MB	_atlas/  (исходно 19.9 MB)
+  844.2 KB	ui/  (исходно 1.0 MB)
+  64.5 KB	audio/  (исходно 113.7 KB)
+  14.7 KB	data/  (исходно 57.4 KB)
+  7.5 KB	scripts/  (исходно 23.2 KB)
+  6.9 KB	rules/  (исходно 62.4 KB)
+  2.3 KB	(корень)  (исходно 6.0 KB)
   2.0 KB	fonts/  (исходно 211.6 KB)
   981 B	sprites/  (исходно 981 B)
   244 B	input/  (исходно 507 B)
   147 B	maps/  (исходно 510 B)
 самые большие файлы (в паке):
   2.2 MB	engine/fx/physis/flame_tall_full_16x4.png  [без сжатия]
+  1.6 MB	_atlas/ui-0.rtex
   1.5 MB	engine/fx/physis/smoke_full_8x8.png  [без сжатия]
-  1.4 MB	_atlas/ui-0.rtex
   1.3 MB	engine/fx/physis/fireball_full_8x8.png  [без сжатия]
   689.6 KB	art/bg/battle_bg.png  [без сжатия]
   539.2 KB	_atlas/effects-0.rtex
@@ -33,11 +33,11 @@ web: web — 28.0 MB
   224.1 KB	art/b/monsters/hydra.png  [без сжатия]
   215.4 KB	engine/fonts/ui.ttf
 атласы текстур (профиль web, страница до 2048):
-  91 текстур -> 3 стр., заполнение 91.5%, дубликатов 0
-  в паке: было 2.9 MB -> стало 2.1 MB (экономия 775.0 KB)
-  видеопамять: было 21.1 MB -> стало 19.6 MB
+  109 текстур -> 3 стр., заполнение 93.7%, дубликатов 0
+  в паке: было 3.1 MB -> стало 2.3 MB (экономия 820.4 KB)
+  видеопамять: было 22.1 MB -> стало 19.9 MB
   группа effects             2 текстур (2 уник.) -> 1 стр., 98.5%
-  группа ui                 89 текстур (89 уник.) -> 2 стр., 90.7%
+  группа ui                107 текстур (107 уник.) -> 2 стр., 93.1%
   не в атласе: engine/fx/physis/fireball_full_8x8.png — too large (1024x1024 > 512)
   не в атласе: engine/fx/physis/flame_16x4.png — too large (1024x512 > 512)
   не в атласе: engine/fx/physis/flame_tall_16x4.png — too large (1024x512 > 512)
@@ -51,21 +51,24 @@ web: web — 28.0 MB
   ... ещё 6 не в атласе
 
 звук (профиль web):
-  audio/block.wav [adpcm, моно, 32 кГц] 18 КБ -> 4 КБ
-  audio/crack.wav [adpcm, моно, 32 кГц] 52 КБ -> 10 КБ
-  audio/forge.wav [adpcm, моно, 32 кГц] 35 КБ -> 7 КБ
-  audio/heal.wav [adpcm, моно, 32 кГц] 35 КБ -> 7 КБ
-  audio/hit.wav [adpcm, моно, 32 кГц] 31 КБ -> 6 КБ
-  audio/junk.wav [adpcm, моно, 32 кГц] 22 КБ -> 4 КБ
-  audio/lock.wav [adpcm, моно, 32 кГц] 19 КБ -> 4 КБ
-  audio/lose.wav [adpcm, 32 кГц] 69 КБ -> 13 КБ
-  audio/merge.wav [adpcm, моно, 32 кГц] 16 КБ -> 3 КБ
-  audio/pair.wav [adpcm, моно, 32 кГц] 22 КБ -> 4 КБ
-  audio/poison.wav [adpcm, моно, 32 кГц] 26 КБ -> 5 КБ
-  audio/refuse.wav [adpcm, 32 кГц] 13 КБ -> 3 КБ
-  audio/shield.wav [adpcm, моно, 32 кГц] 26 КБ -> 5 КБ
+  audio/block.wav [adpcm, моно, 32 кГц] 19 КБ -> 4 КБ
+  audio/crack.wav [adpcm, моно, 32 кГц] 30 КБ -> 6 КБ
+  audio/forge.wav [adpcm, моно, 32 кГц] 30 КБ -> 6 КБ
+  audio/heal.wav [adpcm, моно, 32 кГц] 31 КБ -> 6 КБ
+  audio/hit.wav [adpcm, моно, 32 кГц] 23 КБ -> 5 КБ
+  audio/intro.wav [adpcm, 32 кГц] 31 КБ -> 6 КБ
+  audio/junk.wav [adpcm, моно, 32 кГц] 25 КБ -> 5 КБ
+  audio/lock.wav [adpcm, моно, 32 кГц] 20 КБ -> 4 КБ
+  audio/lose.wav [adpcm, 32 кГц] 76 КБ -> 14 КБ
+  audio/merge.wav [adpcm, моно, 32 кГц] 30 КБ -> 6 КБ
+  audio/pair.wav [adpcm, моно, 32 кГц] 24 КБ -> 5 КБ
+  audio/poison.wav [adpcm, моно, 32 кГц] 28 КБ -> 6 КБ
+  audio/refuse.wav [adpcm, 32 кГц] 20 КБ -> 4 КБ
+  audio/shield.wav [adpcm, моно, 32 кГц] 30 КБ -> 6 КБ
   audio/tap.wav [adpcm, 32 кГц] 7 КБ -> 2 КБ
   audio/thud.wav [adpcm, моно, 32 кГц] 26 КБ -> 5 КБ
-  audio/win.wav [adpcm, 32 кГц] 78 КБ -> 15 КБ
-  audio/windup.wav [adpcm, моно, 32 кГц] 33 КБ -> 7 КБ
-  звук всего: 521 КБ -> 97 КБ
+  audio/tick.wav [adpcm, 32 кГц] 6 КБ -> 2 КБ
+  audio/ui_press.wav [adpcm, 32 кГц] 8 КБ -> 2 КБ
+  audio/win.wav [adpcm, 32 кГц] 100 КБ -> 19 КБ
+  audio/windup.wav [adpcm, моно, 32 кГц] 31 КБ -> 6 КБ
+  звук всего: 585 КБ -> 108 КБ
