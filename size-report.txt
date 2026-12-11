@@ -1,18 +1,18 @@
-web: web — 28.3 MB
+web: web — 28.8 MB
 
 контент (content.rpak):
-файлов: 250, исходный размер 34.2 MB -> пак 15.2 MB (44.4%), дубликатов: 5
+файлов: 268, исходный размер 35.7 MB -> пак 15.7 MB (44.0%), дубликатов: 5
 по папкам (в паке):
   6.3 MB	engine/  (исходно 6.9 MB)
-  5.6 MB	art/  (исходно 5.9 MB)
-  2.3 MB	_atlas/  (исходно 19.9 MB)
-  844.2 KB	ui/  (исходно 1.0 MB)
-  64.5 KB	audio/  (исходно 113.7 KB)
-  14.7 KB	data/  (исходно 57.4 KB)
-  7.5 KB	scripts/  (исходно 23.2 KB)
-  6.9 KB	rules/  (исходно 62.4 KB)
-  2.3 KB	(корень)  (исходно 6.0 KB)
-  2.0 KB	fonts/  (исходно 211.6 KB)
+  5.9 MB	art/  (исходно 6.2 MB)
+  2.6 MB	_atlas/  (исходно 21.0 MB)
+  877.1 KB	ui/  (исходно 1.2 MB)
+  62.3 KB	audio/  (исходно 107.9 KB)
+  15.4 KB	data/  (исходно 60.7 KB)
+  8.8 KB	rules/  (исходно 74.3 KB)
+  8.3 KB	scripts/  (исходно 25.7 KB)
+  2.7 KB	(корень)  (исходно 7.8 KB)
+  1.9 KB	fonts/  (исходно 211.4 KB)
   981 B	sprites/  (исходно 981 B)
   244 B	input/  (исходно 507 B)
   147 B	maps/  (исходно 510 B)
@@ -25,19 +25,19 @@ web: web — 28.3 MB
   539.2 KB	_atlas/effects-0.rtex
   518.7 KB	engine/fx/physis/flame_tall_16x4.png  [без сжатия]
   515.3 KB	engine/fx/physis/flame_16x4.png  [без сжатия]
+  417.4 KB	_atlas/ui-1.rtex
   235.1 KB	art/monsters/hydra.png  [без сжатия]
   230.4 KB	ui/art/mon_hydra_windup.png  [без сжатия]
   229.5 KB	art/b/monsters/hydra_windup.png  [без сжатия]
   227.1 KB	art/monsters/hydra_windup.png  [без сжатия]
   226.3 KB	ui/art/mon_hydra.png  [без сжатия]
   224.1 KB	art/b/monsters/hydra.png  [без сжатия]
-  215.4 KB	engine/fonts/ui.ttf
 атласы текстур (профиль web, страница до 2048):
-  109 текстур -> 3 стр., заполнение 93.7%, дубликатов 0
-  в паке: было 3.1 MB -> стало 2.3 MB (экономия 820.4 KB)
-  видеопамять: было 22.1 MB -> стало 19.9 MB
+  143 текстур -> 3 стр., заполнение 93.2%, дубликатов 0
+  в паке: было 3.4 MB -> стало 2.6 MB (экономия 910.1 KB)
+  видеопамять: было 23.2 MB -> стало 21.0 MB
   группа effects             2 текстур (2 уник.) -> 1 стр., 98.5%
-  группа ui                107 текстур (107 уник.) -> 2 стр., 93.1%
+  группа ui                141 текстур (141 уник.) -> 2 стр., 92.7%
   не в атласе: engine/fx/physis/fireball_full_8x8.png — too large (1024x1024 > 512)
   не в атласе: engine/fx/physis/flame_16x4.png — too large (1024x512 > 512)
   не в атласе: engine/fx/physis/flame_tall_16x4.png — too large (1024x512 > 512)
@@ -48,7 +48,7 @@ web: web — 28.3 MB
   не в атласе: ui/art/mon_hydra_hurt.png — too large (571x545 > 512)
   не в атласе: ui/art/mon_hydra_hurt_white.png — too large (571x545 > 512)
   не в атласе: ui/art/mon_hydra_white.png — too large (571x545 > 512)
-  ... ещё 6 не в атласе
+  ... ещё 7 не в атласе
 
 звук (профиль web):
   audio/block.wav [adpcm, моно, 32 кГц] 19 КБ -> 4 КБ

@@ -1,11 +1,11 @@
 {
   "target": "web",
   "artifact": "web",
-  "artifactBytes": 29637381,
+  "artifactBytes": 30249046,
   "pack": {
-    "rawBytes": 35876926,
-    "packBytes": 15914333,
-    "entries": 250,
+    "rawBytes": 37483494,
+    "packBytes": 16486242,
+    "entries": 268,
     "duplicates": 5,
     "top": [
       {
@@ -13,7 +13,7 @@
         "rawBytes": 2320868,
         "storedBytes": 2320868
       },
-      {"path": "_atlas/ui-0.rtex", "rawBytes": 16678936, "storedBytes": 1647189},
+      {"path": "_atlas/ui-0.rtex", "rawBytes": 16777240, "storedBytes": 1695662},
       {"path": "engine/fx/physis/smoke_full_8x8.png", "rawBytes": 1557716, "storedBytes": 1557716},
       {
         "path": "engine/fx/physis/fireball_full_8x8.png",
@@ -24,32 +24,32 @@
       {"path": "_atlas/effects-0.rtex", "rawBytes": 2040216, "storedBytes": 552098},
       {"path": "engine/fx/physis/flame_tall_16x4.png", "rawBytes": 531148, "storedBytes": 531148},
       {"path": "engine/fx/physis/flame_16x4.png", "rawBytes": 527712, "storedBytes": 527712},
+      {"path": "_atlas/ui-1.rtex", "rawBytes": 3218712, "storedBytes": 427379},
       {"path": "art/monsters/hydra.png", "rawBytes": 240791, "storedBytes": 240791},
       {"path": "ui/art/mon_hydra_windup.png", "rawBytes": 235918, "storedBytes": 235918},
       {"path": "art/b/monsters/hydra_windup.png", "rawBytes": 235003, "storedBytes": 235003},
       {"path": "art/monsters/hydra_windup.png", "rawBytes": 232524, "storedBytes": 232524},
       {"path": "ui/art/mon_hydra.png", "rawBytes": 231782, "storedBytes": 231782},
-      {"path": "art/b/monsters/hydra.png", "rawBytes": 229500, "storedBytes": 229500},
-      {"path": "engine/fonts/ui.ttf", "rawBytes": 512672, "storedBytes": 220575}
+      {"path": "art/b/monsters/hydra.png", "rawBytes": 229500, "storedBytes": 229500}
     ]
   },
   "atlas": {
     "enabled": true,
     "profile": "web",
     "maxPage": 2048,
-    "candidates": 125,
-    "atlased": 109,
+    "candidates": 160,
+    "atlased": 143,
     "framedSheets": 0,
     "duplicates": 0,
     "pages": 3,
-    "occupancyPercent": 93.7,
-    "sourceBytes": 3255073,
-    "atlasBytes": 20848845,
-    "storedBytes": 2414967,
-    "bytesSaved": 840106,
-    "gpuBytesBefore": 23195756,
-    "gpuBytesAfter": 20840192,
-    "textureBindsBefore": 109,
+    "occupancyPercent": 93.2,
+    "sourceBytes": 3609152,
+    "atlasBytes": 22047156,
+    "storedBytes": 2677236,
+    "bytesSaved": 931916,
+    "gpuBytesBefore": 24329324,
+    "gpuBytesAfter": 22036096,
+    "textureBindsBefore": 143,
     "textureBindsAfter": 3,
     "groups": [
       {
@@ -61,10 +61,10 @@
       },
       {
         "group": "ui",
-        "textures": 107,
-        "unique": 107,
+        "textures": 141,
+        "unique": 141,
         "pages": 2,
-        "occupancyPercent": 93.1
+        "occupancyPercent": 92.7
       }
     ],
     "excluded": [
@@ -123,6 +123,7 @@
       {"path": "ui/art/panel_board.png", "reason": "too large (736x648 > 512)", "fixMaxSize": 512},
       {"path": "ui/art/panel_shelf.png", "reason": "too large (764x236 > 512)", "fixMaxSize": 512},
       {"path": "ui/art/panel_top.png", "reason": "too large (760x92 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/map_normal.png", "reason": "alone in group ui|normal"},
       {"path": "sprites/tile.png", "reason": "alone in group units"}
     ]
   }
